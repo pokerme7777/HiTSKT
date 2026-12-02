@@ -5,6 +5,7 @@
 -  Knowledge Tracing
   
 🔥🔥🔥This is the code for the paper HiTSKT: A Hierarchical Transformer Model for Session-awared Knowledge Tracing, accepted by Knowledge-Based Systems [[paper](https://www.sciencedirect.com/science/article/pii/S0950705123010481)].
+To the best of our knowledge, HiTSKT is the first work to explicitly model learning sessions in knowledge tracing, capturing how students’ knowledge evolves both within and across sessions.
 
 ## Setup
 
